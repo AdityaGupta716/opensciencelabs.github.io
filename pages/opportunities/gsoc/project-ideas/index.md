@@ -10,8 +10,6 @@ template: single-sidebar.html
 
 > - **Note 1:** This is the list of projects we intend to propose for **GSoC
 >   2026** (subject to change).
-> - **Note 2:** The **GSoC 2026 Mentoring Organization** application has not
->   opened yet. **Stay tuned!**
 
 Welcome to the Open Science Labs (OSL) project ideas page for Google Summer of
 Code 2026. As an umbrella organization, OSL hosts links to the ideas pages of
@@ -44,10 +42,9 @@ touch with them directly if you have any inquiries._
   learning environment that goes beyond traditional online education.
 - **Project WEB Page**: <https://www.alphaonelabs.com/>
 - **Repository**: <https://github.com/alphaonelabs/education-website>
-- **Communication channel**:
-  [Slack](https://join.slack.com/t/alphaonelabs/shared_invite/zt-7dvtocfr-1dYWOL0XZwEEPUeWXxrB1A)
+- **Communication channel**: TBA
 - **Project Ideas**:
-  [link](https://github.com/alphaonelabs/education-website/wiki/GSOC-2025-Ideas-Refined)
+  [link](https://github.com/alphaonelabs/alphaonelabs-education-website/wiki/GSOC-2026-Ideas)
 
 ### ArxLang/IRx
 
@@ -57,29 +54,25 @@ touch with them directly if you have any inquiries._
 - **Project WEB Page**: <https://irx.arxlang.org/>
 - **Repository**: <https://github.com/arxlang/irx>
 - **Communication channel**: [Discord](https://arxlang.org/discord)
-- **Project Ideas**: [link](https://github.com/arxlang/irx/wiki/Project-Ideas)
-
-### Extralit
-
-- **Description**: Extralit is an open-source platform for researchers to
-  extract structured data from scientific literature. It combines advanced
-  document AI with collaborative human validation workflows to create
-  analysis-ready datasets fit-for-purpose to any scientific domain, enabling
-  faster evidence synthesis and meta-analysis.
-- **Project WEB Page**: <https://docs.extralit.ai/>
-- **Repository**: <https://github.com/extralit/extralit>
-- **Communication channel**:
-  [Slack](https://join.slack.com/t/extralit/shared_invite/zt-32blg3602-0m0XewPBXF7776BQ3m7ZlA)
 - **Project Ideas**:
-  [link](https://github.com/extralit/extralit/wiki/GSoC-Project-Ideas-2025)
+  - [link-1](https://github.com/arxlang/irx/wiki/Project-Ideas)
+  - [link-2](https://github.com/arxlang/arx/wiki/Project-Ideas)
 
-### PyDataStructs
+### Data Umbrella - Event Board
 
-- **Description**: PyDataStructs project aims to be a Python package for various
-  data structures and algorithms (including their parallel implementations).
-- **Project WEB Page**: <https://pydatastructs.readthedocs.io/en/latest/>
+- **Description**: This project improves a community event discovery platform by
+  expanding both the frontend and backend workflows. The frontend, built in
+  React.js, will provide richer search, filtering, and map-based exploration of
+  events. The backend, implemented as a static site generation pipeline running
+  in GitHub Actions, will be extended to support structured event metadata,
+  automated updates, and community-friendly submission instructions. The result
+  will be a more usable, searchable, and maintainable platform for discovering
+  technical and community events.
+- **Project WEB Page**: <https://data-umbrella.github.io/du-event-board/>
+- **Repository**: <https://github.com/data-umbrella/du-event-board>
+- **Communication channel**: [Discord](https://discord.gg/MbRWEVAycW)
 - **Project Ideas**:
-  [link](https://github.com/codezonediitj/pydatastructs/wiki/Google-Summer-of-Code-Project-Ideas)
+  [link](https://github.com/data-umbrella/du-event-board/wiki/Project-Idea)
 
 ### Hiperhealth
 
@@ -90,3 +83,30 @@ touch with them directly if you have any inquiries._
 - **Repository**: <https://github.com/hiperhealth/hiperhealth>
 - **Communication channel**: [Discord](https://discord.gg/Nu4MdGj9jB)
 - **Project Ideas**: [link](https://github.com/sdx-org/sdx/wiki/Project-Ideas)
+
+### Sugar (swarm-external-secrets)
+
+- **Description**: swarm-external-secrets is a Docker plugin that bridges
+  external secrets management systems with Docker Swarm's native secrets
+  infrastructure.
+- **Project WEB Page**: <https://sugar-org.github.io/swarm-external-secrets/>
+- **Repository**: <https://github.com/sugar-org/swarm-external-secrets>
+- **Communication channel**: [Discord](https://discord.gg/4NYdBu7bZy)
+- **Project Ideas**:
+  [link](https://github.com/sugar-org/swarm-external-secrets/wiki/Project-Ideas)
+
+<!--
+### Extralit
+
+- **Description**: Extralit is an open-source tool for researchers to
+  extract structured data from scientific literature. It combines advanced
+  document AI with collaborative human validation workflows to create
+  analysis-ready datasets fit-for-purpose to any scientific domain, enabling
+  faster evidence synthesis and meta-analysis.
+- **Project WEB Page**: <https://docs.extralit.ai/>
+- **Repository**: <https://github.com/extralit/extralit>
+- **Communication channel**:
+  [Slack](https://join.slack.com/t/extralit/shared_invite/zt-3gw1ah8bl-AiVNrkIVYOL4yVGOxN8WFw)
+- **Project Ideas**:
+  [link](https://github.com/extralit/extralit/wiki/GSoC-Project-Ideas-2025) (postponed for 2026)
+-->

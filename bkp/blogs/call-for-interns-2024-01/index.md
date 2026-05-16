@@ -158,7 +158,7 @@ requirements.
   bunch of useful functions.
 - **Category:** Multimedia Processing.
 - **Organization/Project Webpage URL:**
-  [https://osl-incubator.github.io/artbox/](https://osl-incubator.github.io/artbox/)
+  [https://mediatoolbox-org.github.io/artbox/](https://mediatoolbox-org.github.io/artbox/)
 - **Contact:** Ivan Ogasawara
   [ivan.ogasawara@gmail.com](mailto:ivan.ogasawara@gmail.com)
 - **Project Ideas URL:**
@@ -209,8 +209,7 @@ requirements.
   way to define targets and dependencies. Instead of using the Makefile format,
   it uses yaml format.
 - **Categories:** DevOps, Automation
-- **Organization/Project Webpage URL:**
-  [https://osl-incubator.github.io/makim/](https://osl-incubator.github.io/makim/)
+- **Organization/Project Webpage URL:** [https://makim.org/](https://makim.org/)
 - **Contact:** Ivan Ogasawara
   [ivan.ogasawara@gmail.com](mailto:ivan.ogasawara@gmail.com)
 - **Project Ideas URL:**
@@ -273,7 +272,7 @@ requirements.
   configuration file. So the command line would be very simple.
 - **Categories:** DevOps, Container Management
 - **Organization/Project Webpage URL:**
-  [https://osl-incubator.github.io/sugar/e](https://osl-incubator.github.io/sugar/)
+  [https://sugar-org.github.io/sugar/e](https://sugar-org.github.io/sugar/)
 - **Contact:** Ivan Ogasawara
   [ivan.ogasawara@gmail.com](mailto:ivan.ogasawara@gmail.com)
 - **Project Ideas URL:**

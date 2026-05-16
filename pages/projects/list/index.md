@@ -35,7 +35,7 @@ projects:
     type: incubated
     maintainer_name: Ivan Ogasawara
     maintainer_email: ivan.ogasawara@gmail.com
-    url: https://osl-incubator.github.io/artbox/
+    url: https://mediatoolbox-org.github.io/artbox/
     communication_channel:
       provider: discord
       url: https://opensciencelabs.org/discord
@@ -103,7 +103,7 @@ projects:
     type: affiliated
     maintainer_name: Ivan Ogasawara
     maintainer_email: ivan.ogasawara@gmail.com
-    url: https://osl-incubator.github.io/makim/
+    url: https://makim.org/
     communication_channel:
       provider: discord
       url: https://opensciencelabs.org/discord
@@ -195,7 +195,7 @@ projects:
   - name: swarm-external-secrets
     type: affiliated
     maintainer_name: Sai Sanjay
-    maintainer_email: saisanjay7660@gmail.com
+    maintainer_email: sanjay@nullvijayawada.org
     url: https://sugar-org.github.io/swarm-external-secrets/
     communication_channel:
       provider: discord
